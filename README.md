@@ -1,6 +1,6 @@
 ## Your Info:
-1. Matric Number
-1. Name
+1. Matric Number : 294692
+1. Name : Muhammad Danial Bin Mohd Faris
 
 ## Instruction
 1. Install the latest OpenJDK. Video --> [Java | How to install OpenJDK 15 on Windows 10](https://youtu.be/KaUeS5bwvCw)
