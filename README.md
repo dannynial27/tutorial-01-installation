@@ -11,3 +11,6 @@
 ## Screenshot of result/output
 1. JDK & Git
 2. IDE
+
+![image](https://github.com/user-attachments/assets/a12f5f96-32bc-4918-853a-0d2f8948c3f7)
+
